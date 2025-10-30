@@ -1,0 +1,23 @@
+[
+    { "title": "智慧手錶 A1", "desc": "全天候健康監測，支援語音助手與防水設計。", "img": "images/product1.webp" },
+    { "title": "無線耳機 B2", "desc": "降噪功能強大，適合音樂與語音通話。", "img": "images/product2.webp" },
+    { "title": "AI 安控攝影機", "desc": "自動辨識人臉與移動追蹤，支援遠端監控。", "img": "images/product3.jpg" },
+    { "title": "智能掃地機器人", "desc": "自動路徑規劃與避障，遠端控制清掃。", "img": "images/product4.jpg" },
+    { "title": "4K 螢幕顯示器", "desc": "高解析度 27 吋面板，支援 HDR 與多介面輸入。", "img": "images/product5.webp" },
+    { "title": "迷你投影機 C9", "desc": "支援 HDMI / USB 播放，輕便可攜帶。", "img": "images/product6.jpg" },
+    { "title": "智能音箱 D5", "desc": "結合語音控制與智慧家居控制中心。", "img": "images/product7.jpg" },
+    { "title": "無線充電盤 E3", "desc": "支援快速充電與多裝置同時充電。", "img": "images/product8.jpg" },
+    { "title": "智能體脂計", "desc": "自動記錄 BMI、體脂肪與藍牙同步。", "img": "images/product9.webp" },
+    { "title": "電動滑板車 F7", "desc": "時速可達 25km/h，適合城市短距離代步。", "img": "images/product10.jpg" },
+    { "title": "雲端備份裝置", "desc": "支援自動同步與多用戶資料管理。", "img": "images/product11.webp" },
+    { "title": "高速 Wi-Fi 路由器", "desc": "支援雙頻 5G，適合家庭與企業環境。", "img": "images/product12.jpg" },
+    { "title": "3D 列印機", "desc": "高精度列印支援多種耗材，適合創客應用。", "img": "images/product13.png" },
+    { "title": "數位筆記本", "desc": "支援電子筆書寫，內建 OCR 與筆跡轉文字功能。", "img": "images/product14.png" },
+    { "title": "穿戴式心率手環", "desc": "全天候心率監測，支援運動模式與通知推播。", "img": "images/product15.jpg" },
+    { "title": "雙鏡頭行車紀錄器", "desc": "前後 1080p 錄影，支援夜視與碰撞感應錄影。", "img": "images/product16.jpg" },
+    { "title": "智能開關模組", "desc": "整合家庭電路，支援遠端與定時開關。", "img": "images/product17.jpeg" },
+    { "title": "遠端遙控插座", "desc": "可透過 APP 控制開關與功耗統計。", "img": "images/product18.webp" },
+    { "title": "便攜太陽能充電板", "desc": "適合戶外露營與緊急供電使用。", "img": "images/product19.jpg" },
+    { "title": "AI 聲控翻譯機", "desc": "支援中英日韓語即時翻譯，適合出國旅遊。", "img": "images/product20.jpg" }
+]
+  

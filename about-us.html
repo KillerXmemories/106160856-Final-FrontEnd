@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>關於我們 - 夢想集團</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="css/all.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+    .accordion-button{
+        font-size: 20px;
+    }
+    .text-start{
+        padding-left:40px;
+    }
+</style>
+
+<body>
+
+    <!-- Navbar -->
+    <div id="inavbar"></div>
+    <script src="javascript/load-navbar.js" type="module"></script>
+
+    <!-- breadcrumb -->
+    <div id="ibreadcrumb" class="p-3">
+        <nav aria-label="breadcrumb">
+         <ol class="breadcrumb">
+           <li class="breadcrumb-item"><a href="index.html" class="linknoul">主頁</a></li>
+           <li class="breadcrumb-item active" aria-current="page">關於我們</li>
+         </ol>
+       </nav>
+     </div>
+
+    <div class="contentwrapper">
+        <!-- cards -->
+        <div class="card">
+            <div class="row justify-content-center">
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body bg-info">
+                        <h4 class="card-title">林思妤｜AI 應用工程師</h4>
+                        <p class="card-text">擅長將人工智慧技術轉化為實際解決方案...</p>
+                    </div>
+                    <img class="card-img-bottom" src="images/card2.png" alt="Card image">
+                </div>
+            </div>
+        
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/card2.png" alt="Card image">
+                    <div class="card-body bg-info">
+                        <h4 class="card-title">陳柏宏｜產品經理</h4>
+                        <p class="card-text">擅長溝通與規劃產品路線，打造具影響力的數位產品。</p>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body bg-info">
+                        <h4 class="card-title">郭雅婷｜資料科學家</h4>
+                        <p class="card-text">專注於數據分析與預測模型，擅長用數據講故事。</p>
+                    </div>
+                    <img class="card-img-bottom" src="images/card2.png" alt="Card image">
+                </div>
+            </div>
+            </div>
+        </div>
+    
+
+        <!-- QA -->
+        <h2 id="QA">常見問題</h2>
+        <div class="container">
+            <div class="accordion" id="accordionPanelsStayOpenExample">
+                <!-- Q1 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-1" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+                        Q1：你們的產品是否支援跨平台使用？
+                    </button>
+                  </h2>
+                  <div id="panelsStayOpen-1" class="accordion-collapse collapse show" aria-labelledby="panelsStayOpen-headingOne">
+                    <div class="accordion-body text-start">
+                        A：是的，我們的產品設計皆支援網頁、手機與平板等多種平台，提供一致的使用體驗。
+                    </div>
+                  </div>
+                </div>
+                <!-- Q2 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse2" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+                        Q2：可以客製化系統功能嗎？
+                    </button>
+                  </h2>
+                  <div id="panelsStayOpen-collapse2" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingTwo">
+                    <div class="accordion-body text-start">
+                        A：可以，我們提供客製化開發服務，依照您的需求量身打造最適合的解決方案。
+                    </div>
+                  </div>
+                </div>
+                <!-- Q3 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse3" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q3：是否提供系統教育訓練？
+                    </button>
+                  </h2>
+                  <div id="panelsStayOpen-collapse3" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                    <div class="accordion-body text-start">
+                        A：是的，專案完成後我們會安排完整的教育訓練，協助使用者順利上手。
+                    </div>
+                  </div>
+                </div>
+                <!-- Q4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse4" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q4：資料會不會外洩？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse4" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：我們非常重視資安，所有資料皆採用加密傳輸，並定期進行資安檢測。
+                      </div>
+                    </div>
+                </div>
+                <!-- Q5 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse5" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q5：服務是否支援 24 小時？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse5" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：一般技術支援為工作日上班時間。如有企業維運需求，我們也提供 24/7 SLA 合約。
+                      </div>
+                    </div>
+                </div>
+                <!-- Q6 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse6" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q6：是否支援 API 串接？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse6" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：我們的系統皆設計有 API，可與各類 ERP、CRM、POS 系統進行整合。
+                      </div>
+                    </div>
+                </div>
+                <!-- Q7 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse7" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q7：試用期有多長？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse7" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：視產品不同，我們提供 7～30 天不等的免費試用期，讓您充分體驗功能。
+                      </div>
+                    </div>
+                </div>
+                <!-- Q8 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse8" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q8：你們的服務價格如何計算？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse8" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：依照專案規模與功能模組不同，我們提供彈性報價與月費制／一次性購買方案。
+                      </div>
+                    </div>
+                </div>
+                <!-- Q9 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapse9" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                        Q9：你們支援哪些雲端平台？
+                      </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapse9" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+                      <div class="accordion-body text-start">
+                        A：我們支援 AWS、Google Cloud、Microsoft Azure，也可部署於本地端環境
+                      </div>
+                    </div>
+                </div>
+
+
+
+              </div>
+
+        </div>
+
+        <p></p>
+
+        </div>
+    </div>
+
+
+   <!-- footer -->
+   <div id="ifooter"></div>
+   <script src="javascript/load-footer.js" type="module"></script>
+</body>
+

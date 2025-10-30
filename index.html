@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>首頁 - 夢想集團</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="css/all.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+.carousel-inner{
+  background-color: black;
+}
+
+</style>  
+
+<body>
+    
+<!-- Navbar -->
+<div id="inavbar"></div>
+<script src="javascript/load-navbar.js" type="module"></script>
+
+
+<!-- breadcrumb -->
+<!-- <div id="ibreadcrumb" class="p-2">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item active" aria-current="page">主頁</li>
+    </ol>
+  </nav>
+</div> -->
+
+
+
+    <div class="contentwrapper">
+
+      <!-- Carousel -->
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+        <!-- images -->
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/w1.jpeg" class="d-block mx-auto" >
+          </div>
+          <div class="carousel-item">
+            <img src="images/w2.jpeg" class="d-block mx-auto">
+          </div>
+        </div>
+        <!-- prev and next button -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <br>
+    
+      <!-- news -->
+      <div class="container my-5" id="news">
+        <div>
+          <h3>最新消息</h3>
+        </div>
+        <div class="row justify-content-center">
+          
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img class="card-img-bottom" src="images/ai.jpg" alt="Card image">
+              <div class="card-body bg-light">
+                <h4 class="card-title">【技術發表】全新 AI 模型正式上線</h4>
+                <p class="card-text">我們團隊最新開發的 AI 模型「InsightCore」現已上線，具備更強的自然語言理解與自動化分析能力，預計將應用於智慧客服與生產預測等領域。</p>
+                
+              </div>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal1">知道更多</button>
+              <!-- The Modal -->
+              <div class="modal fade" id="myModal1">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!-- Modal Header -->
+                    <div class="modal-header">
+                      <h4 class="modal-title">全新 AI 模型正式上線</h4>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <!-- Modal body -->
+                    <div class="modal-body">
+                      <p>我們團隊歷時半年研發的 AI 模型「InsightCore」今日正式對外發表。此模型採用最新的深度學習架構，在自然語言理解、文件分類、預測分析等多個應用場景皆表現出色。
+                        InsightCore 將廣泛應用於智慧客服、金融風控、醫療問診等高效需求場景，並具備多語言支援與低資源部署的優勢。
+                        未來我們將持續迭代升級，協助企業與組織提升營運效率，實現數據驅動的決策模式。</p>
+                    </div>
+                    <!-- Modal footer -->
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img class="card-img-top" src="images/data-analysis.jpeg" alt="Card image">
+              <div class="card-body bg-light">
+                <h4 class="card-title">【活動快訊】參展 2025 智慧科技大會</h4>
+                <p class="card-text">本公司將參與 2025 年台北智慧科技大會（TechX Taipei），展示我們在 AI、資料分析與雲端運算領域的最新成果，歡迎蒞臨 A5 攤位與我們交流！</p>
+              </div>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal2">知道更多</button>
+              <!-- The Modal -->
+              <div class="modal fade" id="myModal2">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!-- Modal Header -->
+                    <div class="modal-header">
+                      <h4 class="modal-title">參展 2025 智慧科技大會</h4>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <!-- Modal body -->
+                    <div class="modal-body">
+                      <p>我們將於 2025 年 9 月 12 日至 14 日參加於台北南港展覽館舉辦的「智慧科技大會 TechX Taipei 2025」。
+                        本次活動將展出我們在人工智慧、資料分析、自動化與企業數位轉型方面的最新技術成果，並現場展示即時分析平台、智能報表生成、以及 AI 模擬系統的實機操作。
+                        歡迎業界夥伴與企業代表蒞臨 A5 攤位，與我們面對面交流，探索科技如何賦能未來！</p>
+                    </div>
+                    <!-- Modal footer -->
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img class="card-img-bottom" src="images/ai.jpg" alt="Card image">
+              <div class="card-body bg-light">
+                <h4 class="card-title">【合作公告】攜手 XXX 集團推動智慧製造</h4>
+                <p class="card-text">我們與 XXX 集團正式簽署合作協議，將共同導入智慧排程系統與工廠資料可視化解決方案，邁向 AI 驅動的製造升級。</p>
+              </div>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal3">知道更多</button>
+              <!-- The Modal -->
+              <div class="modal fade" id="myModal3">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!-- Modal Header -->
+                    <div class="modal-header">
+                      <h4 class="modal-title">攜手 XXX 集團推動智慧製造</h4>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <!-- Modal body -->
+                    <div class="modal-body">
+                      <p>我們很榮幸宣布與台灣領導製造企業 XXX 集團簽署戰略合作備忘錄。雙方將共同推動智慧製造轉型，導入 AI 排程系統、數據儀表板、與生產效率追蹤平台。
+                        此次合作計畫涵蓋機台數據整合、AI 預測維護、與雲端遠端監控等技術項目，預計可協助 XXX 集團在 2026 年前提高產能利用率 20%。
+                        我們將攜手打造台灣製造業智慧轉型的新標竿。</p>
+                    </div>
+                    <!-- Modal footer -->
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+    
+    </div>
+
+   <!-- footer -->
+   <div id="ifooter"></div>
+   <script src="javascript/load-footer.js" type="module"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+    .contentwrapper{
+        /* height: 100vh; */
+        min-height: 100vh;
+        text-align: center;
+        width: 100%;
+    }
+
+    .breadcrumb{
+        margin: 0;
+      }
+    .content-uscw{
+        height: 100vh;
+        text-align: center;
+        width: 100%;
+    }
+    .products-uscw{
+        /* height: 100vh; */
+        min-height: 100vh;
+        text-align: center;
+        width: 100%;
+    }
+
+    .footer{
+        color: white;
+        background-color: #333;
+        padding: 40px 20px 20px
+    }
+    .footer-container{
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .footer-section h3 {
+        color: #007bff;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 1.2em;
+    }
+    .footer-section p, .footer-section li {
+        font-size: 0.9em;
+        line-height: 1.6;
+        margin-bottom: 8px;
+    }
+
+    .footer-bottom{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    
+    .linknoul{
+        text-decoration: none;
+        
+    }
+
+    .about-us p a{
+        color:white;
+    }
+    .about-us p a:hover{
+        color:#FF5511;
+    }
+    .content-us h3 a{
+        color: #AAAAAA;
+    }
+    .content-us h3 a:hover{
+        color: #FF5511;
+    }
+
+    .about-us h3 a{
+        color: #AAAAAA;
+    }
+    .about-us h3 a:hover{
+        color: #FF5511;
+    }
+
+    .quick-link h3{
+        color: #AAAAAA;
+    }
+    .quick-link p{
+        color: white;
+    }
+    .quick-link p:hover{
+        color: #FF5511;
+        cursor: pointer;
+    }
+    .quick-link p a{
+        color: white;
+    }
+    .quick-link p a:hover{
+        color: #FF5511;
+        cursor: pointer;
+    }

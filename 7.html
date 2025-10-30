@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>api-7 - 夢想集團</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="css/all.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+<!-- Navbar -->
+<div id="inavbar"></div>
+<script src="javascript/load-navbar.js" type="module"></script>
+
+    <!-- breadcrumb -->
+    <div id="ibreadcrumb" class="p-3">
+        <nav aria-label="breadcrumb">
+         <ol class="breadcrumb">
+           <li class="breadcrumb-item"><a href="index.html" class="linknoul">主頁</a></li>
+           <li class="breadcrumb-item active" aria-current="page">API-7</li>
+         </ol>
+       </nav>
+     </div>
+
+  <div class="contentwrapper">
+    <h1>動物認領養</h1>
+    <p>https://data.gov.tw/dataset/85903</p>
+    <hr>
+    <table border="1" width="100%" style="text-align: center;" class="table table-hover">
+        <tr id="top-row">
+            <th>animal_place</th>
+            <th>animal_kind</th>
+            <th>animal_Variety</th>
+            <th>animal_sex</th>
+            <th>animal_colour</th>
+            <th>animal_remark</th>
+            <th>Photo</th>
+        </tr>
+        <tbody id="row">
+        </tbody>
+    </table>
+  </div>
+
+
+   <!-- footer -->
+   <div id="ifooter"></div>
+   <script src="javascript/load-footer.js" type="module"></script>
+</body>
+
+<script>
+    $(document).ready(function(data){
+        $.ajax({
+            url:"https://data.moa.gov.tw/Service/OpenData/TransService.aspx?UnitId=QcbUEzN6E6DL&IsTransData=1",
+            type: 'get',
+            dataType: 'json',
+            success: function(data){
+                var save = "";
+                $.each(data, function(_,res){
+                    save += `
+                        <tr>
+                            <td>${res.animal_place}</td>
+                            <td>${res.animal_kind}</td>
+                            <td>${res.animal_Variety}</td>
+                            <td>${res.animal_sex}</td>
+                            <td>${res.animal_colour}</td>
+                            <td>${res.animal_remark}</td>
+                            <td><img src="${res.album_file}" width=100 height=100></td>
+                    `
+                })
+                $('#row').html(save);
+            },
+            error: function(error){
+                console.log("req error:"+ error);
+            }
+        })
+    })
+</script>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>api-4 - 夢想集團</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="css/all.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+<!-- Navbar -->
+<div id="inavbar"></div>
+<script src="javascript/load-navbar.js" type="module"></script>
+
+    <!-- breadcrumb -->
+    <div id="ibreadcrumb" class="p-3">
+        <nav aria-label="breadcrumb">
+         <ol class="breadcrumb">
+           <li class="breadcrumb-item"><a href="index.html" class="linknoul">主頁</a></li>
+           <li class="breadcrumb-item active" aria-current="page">API-4</li>
+         </ol>
+       </nav>
+     </div>
+
+  <div class="contentwrapper">
+    <h1>細懸浮微粒資料（PM2.5）</h1>
+    <p>https://data.gov.tw/dataset/34827</p>
+    <hr>
+    <table border="1" width="100%" style="text-align: center;" class="table table-hover">
+        <tr id="top-row">
+        </tr>
+        <tbody id="row">
+        </tbody>
+    </table>
+  </div>
+
+   <!-- footer -->
+   <div id="ifooter"></div>
+   <script src="javascript/load-footer.js" type="module"></script>
+   
+</body>
+
+<script>
+    $(document).ready(function(){
+        $.ajax({
+            url:"https://data.moenv.gov.tw/api/v2/aqx_p_02?api_key=221974dd-667c-4243-b308-61b60bc29986&limit=1000&sort=datacreationdate%20desc&format=JSON",
+            type: 'get',
+            dataType: 'json',
+            success: function(data){
+                $.each(data.fields, function(index, field){
+                    $('#top-row').append(`
+                        <th>${field.id}</th>
+                    `)
+                });
+                var save = "";
+                var keys = Object.keys(data.records[0])
+                $.each(data.records, function(idx, record){
+                    
+                    save += "<tr>";
+                    $.each(keys, function(_,key){
+                        save += "<td>" + record[key] + "</td>";
+                    })
+                    save += "</tr>";
+                });
+                //console.log(save);
+                $('#row').html(save);
+            },
+            error: function(error){
+                console.log("req error:"+ error);
+            }
+        })
+    })
+</script>
+</html>
